@@ -75,7 +75,7 @@ Make sure the Spring Boot backend is running.
 Default Backend URL:
 
 ```
-http://localhost:8080
+http://localhost:8082
 ```
 
 If your backend URL changes, update the API URL in your Axios configuration.
