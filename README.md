@@ -1,16 +1,132 @@
-# React + Vite
+# Login Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern and responsive Login & Registration Frontend built using **React.js**. This application communicates with a Spring Boot backend using REST APIs to authenticate users and manage registration.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- User Registration
+- User Login
+- Responsive User Interface
+- API Integration with Spring Boot Backend
+- Axios for HTTP Requests
+- React Hooks
+- Component-Based Architecture
+- Form Validation
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Axios
+- Node.js
+- npm
+- VS Code
 
-## Expanding the Oxlint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```
+src
+├── components
+├── pages
+├── services
+├── App.js
+├── index.js
+└── App.css
+```
+
+## Getting Started
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/Shubham-Gade1303/login-frontend.git
+```
+
+### Navigate to Project
+
+```bash
+cd login-frontend
+```
+
+### Install Dependencies
+
+```bash
+npm install
+```
+
+### Start the Development Server
+
+```bash
+npm start
+```
+
+The application will start at:
+
+```
+http://localhost:3000
+```
+
+## Backend Configuration
+
+Make sure the Spring Boot backend is running.
+
+Default Backend URL:
+
+```
+http://localhost:8080
+```
+
+If your backend URL changes, update the API URL in your Axios configuration.
+
+Example:
+
+```javascript
+const BASE_URL = "http://localhost:8080";
+```
+
+## Application Flow
+
+1. User opens the application.
+2. User registers with their details.
+3. Registration data is sent to the Spring Boot backend.
+4. User logs in using email and password.
+5. Backend validates the credentials.
+6. Success or error message is displayed on the frontend.
+
+## Screens
+
+- Login Page
+- Registration Page
+- Success/Error Messages
+
+## Future Improvements
+
+- JWT Authentication
+- Protected Routes
+- Dashboard Page
+- Forgot Password
+- Remember Me
+- User Profile
+- Dark Mode
+- Responsive Mobile Design
+- Toast Notifications
+- Form Validation using React Hook Form
+
+## Backend Repository
+
+Connect this frontend with the Spring Boot backend:
+
+**Backend Repository:**
+https://github.com/Shubham-Gade1303/login-backend
+
+## Author
+
+**Shubham Gade**
+
+- GitHub: https://github.com/Shubham-Gade1303
+
+## License
+
+This project is developed for learning and practice purposes.
