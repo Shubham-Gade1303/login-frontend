@@ -97,8 +97,7 @@ const BASE_URL = "http://localhost:8080";
 
 ## Screens
 
-- Login Page
-- Registration Page
+- Registration Page or on that page Login button is created 
 - Success/Error Messages
 
 ## Future Improvements
