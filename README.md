@@ -116,6 +116,7 @@ const BASE_URL = "http://localhost:8080";
 ## Backend Repository
 
 Connect this frontend with the Spring Boot backend:
+added new API 
 
 **Backend Repository:**
 https://github.com/Shubham-Gade1303/login-backend
